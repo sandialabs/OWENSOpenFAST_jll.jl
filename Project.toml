@@ -1,6 +1,6 @@
 name = "OWENSOpenFAST_jll"
 uuid = "ac0e1b5c-a850-5466-8291-e142bbb8e693"
-version = "4.0.0-DEV.24c05a7+0"
+version = "4.0.0+0"
 
 [deps]
 JLLWrappers = "692b3bcd-3c85-4b1f-b108-f13ce0eb3210"
